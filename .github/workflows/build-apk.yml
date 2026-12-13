@@ -46,7 +46,7 @@ jobs:
 
       - name: Crea l'APK
         run: |
-          sed -i 's/VERSION_1_8/VERSION_17/g; s/"1.8"/"17"/g' "$PROJECT_DIR/app/build.gradle.kts"
+          sed -i 's/VERSION_1_8/VERSION_17/g; s/1\.8/17/g' "$PROJECT_DIR/app/build.gradle.kts"
             find "$PROJECT_DIR" -name '*.gradle.kts' -type f -exec sed -i 's/VERSION_1_8/VERSION_17/g; s/"1.8"/"17"/g' {} +
             gradle --no-daemon -p "$PROJECT_DIR" assembleDebug
 
