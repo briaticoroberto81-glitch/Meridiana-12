@@ -42,6 +42,7 @@ jobs:
           fi
           echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
           echo "Progetto trovato in: $PROJECT_DIR"
+          
 
       - name: Crea l'APK
         run: |
